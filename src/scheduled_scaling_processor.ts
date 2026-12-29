@@ -27,11 +27,13 @@ const REGION_TIMEZONE_MAP: Record<string, string> = {
     'ap-mumbai-1': 'Asia/Kolkata',
     'ap-sydney-1': 'Australia/Sydney',
     'ap-tokyo-1': 'Asia/Tokyo',
+    'ap-seoul-1': 'Asia/Seoul',
     'eu-frankfurt-1': 'Europe/Berlin',
     'uk-london-1': 'Europe/London',
     'us-ashburn-1': 'America/New_York',
     'us-phoenix-1': 'America/Phoenix',
     'sa-saopaulo-1': 'America/Sao_Paulo',
+    'sa-vinhedo-1': 'America/Sao_Paulo',
     'me-jeddah-1': 'Asia/Riyadh',
     'ca-toronto-1': 'America/Toronto',
 };

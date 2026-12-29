@@ -522,6 +522,15 @@ describe('ScheduledScalingProcessor', () => {
             assert.strictEqual(result, 'America/New_York');
         });
 
+        test('maps ap-seoul-1 and sa-vinhedo-1', () => {
+            const config = { enabled: true, periods: [] };
+            assert.strictEqual(ScheduledScalingProcessor.resolveTimezone(config, 'ap-seoul-1', 'UTC'), 'Asia/Seoul');
+            assert.strictEqual(
+                ScheduledScalingProcessor.resolveTimezone(config, 'sa-vinhedo-1', 'UTC'),
+                'America/Sao_Paulo',
+            );
+        });
+
         test('falls back to default timezone for unknown region', () => {
             const config = { enabled: true, periods: [] };
             const result = ScheduledScalingProcessor.resolveTimezone(config, 'unknown-region-1', 'UTC');
